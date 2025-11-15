@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio Semântico - Ryan Silva</title>
+    <meta
+      name="description"
+      content="Portfólio de Ryan Silva, Desenvolvedor Web focado em semântica, acessibilidade e Tailwind CSS."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/src/js/carrossel.js" defer></script>
+    <script src="/src/js/tailwind.config.js" defer></script>
+    <script src="/src/js/menuMobile.js" defer></script>
+  </head>
+  <body class="bg-white text-gray-800 antialiased">
+    <header class="sticky top-0 z-50 bg-white shadow-md" role="banner">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav
+          class="flex justify-between items-center h-16"
+          aria-label="Navegação Principal"
+        >
+          <div class="flex-shrink-0">
+            <a
+              href="#hero"
+              class="text-2xl font-bold text-primary-dark"
+              aria-label="Ir para o Início"
+              >Ryan Silva</a
+            >
+          </div>
+
+          <ul class="hidden sm:ml-6 sm:flex sm:space-x-8" role="list">
+            <li>
+              <a
+                href="#hero"
+                class="px-3 py-2 rounded-md text-sm font-medium text-gray-900 hover:text-primary-light transition duration-300"
+                >Início</a
+              >
+            </li>
+            <li>
+              <a
+                href="#projetos"
+                class="px-3 py-2 rounded-md text-sm font-medium text-gray-900 hover:text-primary-light transition duration-300"
+                >Projetos</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contato"
+                class="px-3 py-2 rounded-md text-sm font-medium text-gray-900 hover:text-primary-light transition duration-300"
+                >Contato</a
+              >
+            </li>
+          </ul>
+
+          <button
+            id="menu-button"
+            type="button"
+            class="sm:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-primary-dark focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-light"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            title="Abrir Menu"
+          >
+            <svg
+              class="h-6 w-6"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </nav>
+      </div>
+      <div
+        class="sm:hidden hidden"
+        id="mobile-menu"
+        role="menu"
+        aria-labelledby="menu-button"
+      >
+        <ul class="px-2 pt-2 pb-3 space-y-1" role="list">
+          <li>
+            <a
+              href="#hero"
+              class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-secondary-gray"
+              >Início</a
+            >
+          </li>
+          <li>
+            <a
+              href="#projetos"
+              class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-secondary-gray"
+              >Projetos</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contato"
+              class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-secondary-gray"
+              >Contato</a
+            >
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="content" tabindex="-1">
+      <section
+        id="hero"
+        class="bg-secondary-gray pt-16 pb-24 sm:pt-24 sm:pb-32"
+        aria-labelledby="hero-title"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+            <div
+              class="flex flex-col content-center items-center order-2 lg:order-1 mt-10 lg:mt-0 text-center lg:text-start lg:items-start"
+            >
+              <h1
+                id="hero-title"
+                class="text-gray-900 text-4xl sm:text-5xl md:text-6xl md:text-center font-extrabold tracking-tight lg:text-start"
+              >
+                Hey guys
+                <span class="text-primary-light">Me chamo Ryan Silva</span>
+              </h1>
+
+              <p class="mt-4 text-xl text-gray-600 max-w-lg">
+                Desenvolvedor Web Construo interfaces rápidas e modernas usando
+                tecnologias como, Html, Css, Js e Tailwind CSS.
+              </p>
+
+              <div class="mt-8 flex gap-3">
+                <a
+                  href="#projetos"
+                  class="px-6 py-3 border border-transparent rounded-md shadow-lg text-base font-medium text-white bg-primary-dark hover:bg-primary-light transition duration-300"
+                  role="button"
+                >
+                  Ver Projetos
+                </a>
+                <a
+                  href="https://github.com/srjuninn/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-6 py-3 border border-gray-300 rounded-md shadow-sm text-base font-medium text-gray-700 bg-white hover:bg-gray-50 transition duration-300"
+                  role="button"
+                >
+                  GitHub <span class="sr-only">(Abrirá em nova aba)</span>
+                </a>
+              </div>
+            </div>
+
+            <div
+              class="mt-[50px] order-1 lg:order-2 flex justify-center lg:justify-end"
+            >
+              <figure
+                class="relative overflow-hidden w-64 h-64 sm:w-80 sm:h-80 rounded-full ring-4 ring-primary-light ring-offset-4 shadow-2xl"
+              >
+                <img
+                  class="object-cover w-full h-full"
+                  src="/src/assets/images/profilePhoto.png"
+                  alt="Foto de perfil profissional de Ryan Silva."
+                  onerror="this.onerror=null; this.src='https://placehold.co/320x320/3b82f6/ffffff?text=Ryan+Silva';"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="w-full border-t border-gray-200" aria-hidden="true"></div>
+
+      <section
+        id="projetos"
+        class="py-16 sm:py-24"
+        aria-labelledby="projetos-heading"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2
+            id="projetos-heading"
+            class="text-3xl font-extrabold text-gray-900 text-center mb-12"
+          >
+            Meus Projetos Recentes
+          </h2>
+
+          <div class="relative">
+            <button
+              id="prev-btn"
+              aria-label="Projeto Anterior"
+              class="absolute hidden sm:flex left-0 top-1/2 -translate-y-1/2 p-2 bg-white rounded-full shadow-lg z-10 hover:bg-gray-100 transition disabled:opacity-50 disabled:cursor-not-allowed"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6 text-gray-700"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M15 19l-7-7 7-7"
+                />
+              </svg>
+            </button>
+
+            <div id="carousel-container" class="overflow-hidden">
+              <ul
+                id="projects-list"
+                class="flex transition-transform duration-500 ease-in-out md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-8"
+                role="list"
+              >
+                <li
+                  class="flex-shrink-0 w-full md:w-auto lg:w-auto bg-white rounded-lg overflow-hidden border border-gray-100 shadow-xl hover:shadow-2xl transition duration-300"
+                >
+                  <article>
+                    <img
+                      class="w-full h-48 object-cover"
+                      src="/src/assets//images/NeoFIFoto.png"
+                      alt="Captura de tela do Projeto NeoFi"
+                    />
+
+                    <div class="p-6">
+                      <h3>
+                        <a
+                          href="https://neofiproject.vercel.app/"
+                          class="text-xl font-semibold text-gray-900 mb-2 hover:text-primary-light transition duration-300"
+                          >NeoFi</a
+                        >
+                      </h3>
+                      <p class="text-sm text-gray-600 mb-4">
+                        Desenvolvido com HTML, CSS** e um pouco de JavaScript.
+                        Foco em responsividade e performance.
+                      </p>
+                      <div class="flex justify-between items-center">
+                        <span
+                          class="text-xs font-medium text-primary-dark bg-blue-100 px-2 py-1 rounded-full"
+                          aria-label="Tecnologia utilizada: JavaScript"
+                          >JavaScript</span
+                        >
+                        <a
+                          href="https://neofiproject.vercel.app/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="text-sm font-medium text-primary-light hover:text-primary-dark transition duration-300"
+                        >
+                          Ver Projeto &rarr;
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                </li>
+
+                <li
+                  class="flex-shrink-0 w-full md:w-auto lg:w-auto bg-white rounded-lg overflow-hidden border border-gray-100 shadow-xl hover:shadow-2xl transition duration-300"
+                >
+                  <article>
+                    <img
+                      class="w-full h-48 object-cover"
+                      src="/src/assets/images/NexcentFoto.png"
+                      alt="Captura de tela da Nexcent"
+                    />
+                    <div class="p-6">
+                      <h3>
+                        <a
+                          href="https://project-nexcent-eta.vercel.app/"
+                          class="text-xl font-semibold text-gray-900 mb-2 hover:text-primary-light transition duration-300"
+                          >Design Responsivo</a
+                        >
+                      </h3>
+                      <p class="text-sm text-gray-600 mb-4">
+                        Criação de uma landing page para um produto fictício.
+                        Uso intenso de flexbox para o layout.
+                      </p>
+                      <div class="flex justify-between items-center">
+                        <span
+                          class="text-xs font-medium text-primary-dark bg-blue-100 px-2 py-1 rounded-full"
+                          aria-label="Tecnologia utilizada: Design Responsivo"
+                          >Design Responsivo</span
+                        >
+                        <a
+                          href="https://project-nexcent-eta.vercel.app/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="text-sm font-medium text-primary-light hover:text-primary-dark transition duration-300"
+                        >
+                          Ver Projeto &rarr;
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                </li>
+
+                <li
+                  class="flex-shrink-0 w-full md:w-auto lg:w-auto bg-white rounded-lg overflow-hidden border border-gray-100 shadow-xl hover:shadow-2xl transition duration-300"
+                >
+                  <article>
+                    <img
+                      class="w-full h-48 object-cover"
+                      src="/src/assets/images/ApiCepFoto.png"
+                      alt="Captura de tela CepAPI"
+                    />
+                    <div class="p-6">
+                      <h3>
+                        <a
+                          href="https://project-cep-api.vercel.app/"
+                          class="text-xl font-semibold text-gray-900 mb-2 hover:text-primary-light transition duration-300"
+                          >CEP API</a
+                        >
+                      </h3>
+                      <p class="text-sm text-gray-600 mb-4">
+                        Consumo de uma API pública para busca de CEPs no Brasil.
+                        Ultilizado o Js Fetch API para requisições assíncronas.
+                      </p>
+                      <div class="flex justify-between items-center">
+                        <span
+                          class="text-xs font-medium text-primary-dark bg-blue-100 px-2 py-1 rounded-full"
+                          aria-label="Tecnologia utilizada: Consumo API"
+                          >Consumo API</span
+                        >
+                        <a
+                          href="https://project-cep-api.vercel.app/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="text-sm font-medium text-primary-light hover:text-primary-dark transition duration-300"
+                        >
+                          Ver Projeto &rarr;
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              id="next-btn"
+              aria-label="Próximo Projeto"
+              class="absolute hidden sm:flex right-0 top-1/2 -translate-y-1/2 p-2 bg-white rounded-full shadow-lg z-10 hover:bg-gray-100 transition disabled:opacity-50 disabled:cursor-not-allowed"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6 text-gray-700"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 5l7 7-7 7"
+                />
+              </svg>
+            </button>
+          </div>
+          <div class="text-center mt-12">
+            <a
+              href="https://github.com/srjuninn?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center px-6 py-3 border border-transparent rounded-md shadow-sm text-base font-medium text-white bg-gray-700 hover:bg-gray-900 transition duration-300"
+              role="button"
+            >
+              Ver Todos os Repositórios no GitHub
+              <span class="sr-only"></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="w-full border-t border-gray-200" aria-hidden="true"></div>
+    </main>
+
+    <footer
+      id="contato"
+      class="bg-primary-dark text-white py-8"
+      role="contentinfo"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <nav class="mb-4" aria-label="Links de Contato e Navegação Secundária">
+          <a
+            href="#hero"
+            class="mx-2 hover:text-primary-light transition duration-300"
+            >Início</a
+          >
+          <a
+            href="#projetos"
+            class="mx-2 hover:text-primary-light transition duration-300"
+            >Projetos</a
+          >
+          <a
+            href="mailto:ryanferreiradasilva2006@gmail.com"
+            class="mx-2 hover:text-primary-light transition duration-300"
+            >Email</a
+          >
+          <a
+            href="https://www.linkedin.com/in/ryan-silva-2077ab2ab/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mx-2 hover:text-primary-light transition duration-300"
+            >LinkedIn</a
+          >
+        </nav>
+        <p class="text-sm text-gray-400">
+          &copy; 2025 Ryan Silva. Todos os direitos reservados. | Desenvolvido
+          com Semântica e Tailwind CSS.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
